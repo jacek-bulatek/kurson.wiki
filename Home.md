@@ -10,4 +10,4 @@ Coded something that might work and wondering 'now what'? That's a good place to
 
 * Git step-by-step for dummies:
 
-git commands you'll need - in order!
+Git commands you'll need - in order! Order ilustrates the workflow, so it is advised to look it up even for experienced players.
