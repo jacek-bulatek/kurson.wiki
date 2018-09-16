@@ -22,7 +22,7 @@ $ git commit -m "`[<github-task-id>] <github-task-name>`"    (or simple 'git com
 
 6. Push your commit to active Sprint branch
 
-$ git push origin dev-<your-github-username>-<github-task-id>
+$ git push origin `dev-<your-github-username>-<github-task-id>`
 
 7. Go to github.com and create a pull request
 
