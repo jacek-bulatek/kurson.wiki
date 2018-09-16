@@ -6,7 +6,9 @@
 
 `$ git checkout -b dev-<your_github_username>-<github_task_number>`
 
-3. Make changes in code adequate to your task's description.
+3. Go to github.com to "Projects" tab and move your task from TODO to In Progress
+
+3a. Make changes in code adequate to your task's description.
 
 4. If you forgot meantime which files you have changed check it out - otherwise go to step 4a:
 
@@ -27,6 +29,8 @@
 7. Go to github.com and create a pull request
 
 8. Add reviewers to your code and ask them nicely to review your code.
+
+8a. Go to github.com to tab "Projects" and move your task from "In Progress" to "In Review". (you can now work on other tasks if nothing blocks you)
 
 9. If review passed, reviewer will merge your branch, and your task is done, congrats! Otherwise go to step 9a :(
 
