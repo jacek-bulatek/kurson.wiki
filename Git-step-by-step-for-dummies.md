@@ -1,4 +1,4 @@
-1. Download repo:
+1. Download repo (this step needs to be done only once):
 
 $ git clone git@github.com:jacek-bulatek/kurson.git
 
