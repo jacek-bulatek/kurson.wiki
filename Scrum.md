@@ -20,6 +20,10 @@ Assignee: AndrzejBulatek
 
 Assignee: Unassigned
 
+* Design message objects Class
+
+Assignee: Unassigned
+
 * Implement sending objects from Mobile App to Server
 
 Assignee: Unassigned
