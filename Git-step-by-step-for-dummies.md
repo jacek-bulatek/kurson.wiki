@@ -18,7 +18,7 @@ $ git add <PATH/TO/CHANGED.FILE>
 
 5. Commit those changes:
 
-$ git commit -m "[<github-task-id>] <github-task-name>"    (or simple 'git commit' and edit commit message in default editor)
+$ git commit -m "`[<github-task-id>] <github-task-name>`"    (or simple 'git commit' and edit commit message in default editor)
 
 6. Push your commit to active Sprint branch
 
