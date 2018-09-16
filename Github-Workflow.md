@@ -2,30 +2,29 @@
 ### Branches naming ###
 Do not push directly to master or release branches. Push to your own, task's related branch, when finish works on the task, create pull request with review request (as a base for pull request set current release branch).
 List of branches:
-* `master` - do not use it anymore
-* `POC` - Proof of Concept branch - we merge SprintXX branches into this one
-* `SprintXX` - i.e. Sprint01 etc. - branches for current sprint, dev branches are merged into those
+* `protected-POC` - Proof of Concept branch - we merge SprintXX branches into this one
+* `protected-SprintXX` - i.e. Sprint01 etc. - branches for current sprint, dev branches are merged into those
 * `dev-*` - development branches used for current works
 
-Development branches naming: `dev-<gitgub_user_name>-<clickup-task-id>`
+Development branches naming: `dev-<gitgub_user_name>-<github_task_number>`
 
-(ClickUp taks ID format is: `#<number>`)
+(GitHub taks ID format is: `#<number>`)
 
 ### Commit messages ###
 Commit message shall contains:
 
-1st line: `[<clickup-task-id>] <clickup-task-title>`
+1st line: `Resolves: <github-task-id> <clickup-task-title>`
 
 next lines: Your description of works done
 
 ### Example ###
 Branch:
 
-    dev-jacek-bulatek-#va91
+    dev-jacek-bulatek-#2
 
 Commit message:
 
-    [#va91] Change switching level approach or add handle to the 'Back' buttons
+    Resolves: #2 test closing issue with commit
 
 ## GitHub workflow for issues excluding bugs
 
