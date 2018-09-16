@@ -30,7 +30,7 @@
 
 8. Add reviewers to your code and ask them nicely to review your code.
 
-8a. Go to github.com to tab "Projects" and move your task from "In Progress" to "In Review". (you can now work on other tasks if nothing blocks you)
+8a. Go to github.com to tab "Projects" and move your task from "In Progress" to "Under Review". (you can now work on other tasks if nothing blocks you)
 
 9. If review passed, reviewer will merge your branch, and your task is done, congrats! Otherwise go to step 9a :(
 
