@@ -24,7 +24,7 @@ Branch:
 
 Commit message:
 
-    Resolves: #2 test closing issue with commit
+    Resolves: #2 Test closing issue with commit
 
 ## GitHub workflow for issues excluding bugs
 
