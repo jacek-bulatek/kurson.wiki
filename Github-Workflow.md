@@ -19,9 +19,7 @@ next lines: Your description of works done
 
 Pull Request Commit Message:
 
-<Commit message from merging branch>
-
-Resolves <github-task-id>
+<Commit message from merging branch> resolves <github-task-id>
 
 ### Example ###
 Branch:
@@ -34,9 +32,7 @@ Commit message:
 
 Pull Request Commit Message:
 
-    [#2] Test issue reference in commit message
-
-    Resolves #2
+    [#2] Test issue reference in commit message resolves #2
 
 ## GitHub workflow for issues excluding bugs
 
