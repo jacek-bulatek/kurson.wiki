@@ -4,7 +4,7 @@ $ git clone git@github.com:jacek-bulatek/kurson.git
 
 2. After double-check to which task you're assigned create local branch:
 
-$ git checkout -b dev-<your_github_username>-<github_task_nubmer>
+$ git checkout -b dev-<your_github_username>-<github_task_number>
 
 3. Make changes in code adequate to your task's description.
 
