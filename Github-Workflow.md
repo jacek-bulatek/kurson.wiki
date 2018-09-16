@@ -3,7 +3,8 @@
 Do not push directly to master or release branches. Push to your own, task's related branch, when finish works on the task, create pull request with review request (as a base for pull request set current release branch).
 List of branches:
 * `master` - do not use it anymore
-* `POC` - current release branch
+* `POC` - Proof of Concept branch - we merge SprintXX branches into this one
+* `SprintXX` - i.e. Sprint01 etc. - branches for current sprint, dev branches are merged into those
 * `dev-*` - development branches used for current works
 
 Development branches naming: `dev-<gitgub_user_name>-<clickup-task-id>`
