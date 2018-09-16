@@ -13,9 +13,15 @@ Development branches naming: `dev-<gitgub_user_name>-<github_task_number>`
 ### Commit messages ###
 Commit message shall contains:
 
-1st line: `Resolves: <github-task-id> <clickup-task-title>`
+1st line: `[<github-task-id>] <clickup-task-title>`
 
 next lines: Your description of works done
+
+Pull Request Commit Message:
+
+<Commit message from merging branch>
+
+Resolves <github-task-id>
 
 ### Example ###
 Branch:
@@ -24,7 +30,13 @@ Branch:
 
 Commit message:
 
-    Resolves: #2 Test closing issue with commit
+    [#2] Test issue reference in commit message
+
+Pull Request Commit Message:
+
+    [#2] Test issue reference in commit message
+
+    Resolves #2
 
 ## GitHub workflow for issues excluding bugs
 
