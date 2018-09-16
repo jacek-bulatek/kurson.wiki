@@ -1,28 +1,28 @@
 1. Download repo (this step needs to be done only once):
 
-$ git clone git@github.com:jacek-bulatek/kurson.git
+`$ git clone git@github.com:jacek-bulatek/kurson.git`
 
 2. After double-check to which task you're assigned create local branch:
 
-$ git checkout -b dev-<your_github_username>-<github_task_number>
+`$ git checkout -b dev-<your_github_username>-<github_task_number>`
 
 3. Make changes in code adequate to your task's description.
 
 4. If you forgot meantime which files you have changed check it out - otherwise go to step 4a:
 
-$ git status
+`$ git status`
 
 4a. Add changed files to commit:
 
-$ git add <PATH/TO/CHANGED.FILE>
+`$ git add <PATH/TO/CHANGED.FILE>`
 
 5. Commit those changes:
 
-$ git commit -m "`[<github-task-id>] <github-task-name>`"    (or simple 'git commit' and edit commit message in default editor)
+`$ git commit -m "[<github-task-id>] <github-task-name>"    (or simple 'git commit' and edit commit message in default editor)`
 
 6. Push your commit to active Sprint branch
 
-$ git push origin `dev-<your-github-username>-<github-task-id>`
+`$ git push origin dev-<your-github-username>-<github-task-id>`
 
 7. Go to github.com and create a pull request
 
@@ -34,6 +34,6 @@ $ git push origin `dev-<your-github-username>-<github-task-id>`
 
 10. Update your commit by these changes:
 
-$ git commit --amend   (default editor will open to give you chance to change commit message if necessary)
+`$ git commit --amend   (default editor will open to give you chance to change commit message if necessary)`
 
 11. Ask reviewers to look up your brand new code and go back to step 9. 
