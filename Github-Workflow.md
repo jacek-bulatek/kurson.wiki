@@ -19,7 +19,7 @@ next lines: Your description of works done
 
 Pull Request Commit Message:
 
-<Commit message from merging branch> resolves <github-task-id>
+`<Commit message from merging branch> resolves <github-task-id>`
 
 ### Example ###
 Branch:
