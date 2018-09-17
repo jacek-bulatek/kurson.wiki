@@ -34,6 +34,8 @@ Pull Request Commit Message:
 
     [#2] Test issue reference in commit message resolves #2
 
+Remember!!! After reviewing and merging pull request move task in Projects tab from 'Under Review' to 'Done'.
+
 ## GitHub workflow for issues excluding bugs
 
 ![GitHub workflow](https://lh3.googleusercontent.com/no7Ae9SntaVW3YNBu3PEgPy-0YVvdrjnd5vut_unZLMunl2SnuP3XY9VdIcRt6rXDVKtB9x1WYpMCFNFo1u-XTYVIAr907mD4DNubw6_HaqD2jEQ27mV0c-tBNF1E17bT26e7_3HgBlm7-rEN8ZBrOEdp01T2dx9LY67sYWBt-1nVqV5b1dZqPcxAVdDn5OAA1hazkO__uzUc8WPABE1dpzvdGa1XixKRdcnlmJ_M5Pyb-XPrK8yiuyj9mhXGCjlDuDYs9PqqKJIQC2SuzBZXww9laB2lTlXvlG1_e5iwg2PlJVgsjq48iC_mo5BgY3vDEUBsytjbV9fFqYOZuWEBbLxE23JNj6Ub10p5WT4TvkW3sA22kDk6p4cSpGLp0y7nyMP-vgofdpog6WDPKT0i66fLLrtLPdoXATKUM9aJ7IGRMkWzvUrRU52uOaKeDk9t5YFN2b-R8gE2JUhzqHU06wZs4tdEsTlcKr0PDV-3xie3vB7BP-s04Y2UHqZGoZL4_Vk455RmdMJIKvTspkQr7egYQ-wWaCp5EPcR3JMztQ-FsNJhYncmx_zS-UUhVtTEOoupDQleWHBlgNKVDd66MUtSsnroy45R_SPZLycyno5IovHfFwgyE1osEOdLJeEYJeQNT6BtYO4KcnSIUjDaVw8oKxkHZCFIzQ=w494-h778-no)
