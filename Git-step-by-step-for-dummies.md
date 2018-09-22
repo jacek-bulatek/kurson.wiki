@@ -6,7 +6,7 @@
 
 `$ git checkout -b dev-<your_github_username>-<github_task_number>`
 
-3. Go to github.com to "Projects" tab and move your task from TODO to In Progress
+3. Go to github.com/jacek-bulatek/kurson/ to "Projects" tab and move your task from TODO to In Progress
 
 3a. Make changes in code adequate to your task's description.
 
@@ -26,11 +26,11 @@
 
 `$ git push origin dev-<your-github-username>-<github-task-id>`
 
-7. Go to github.com and create a pull request
+7. Go to github.com/jacek-bulatek/kurson/ and create a pull request (checkout of protected-Sprint01 branch and trying merging commit wont work since this branch is protected).
 
 8. Add reviewers to your code and ask them nicely to review your code.
 
-8a. Go to github.com to tab "Projects" and move your task from "In Progress" to "Under Review". (you can now work on other tasks if nothing blocks you)
+8a. Go to github.com/jacek-bulatek/kurson/ to tab "Projects" and move your task from "In Progress" to "Under Review". (you can now work on other tasks if nothing blocks you)
 
 9. If review passed, reviewer will merge your branch, and your task is done, congrats! Otherwise go to step 9a :(
 
