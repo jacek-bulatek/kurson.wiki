@@ -2,7 +2,7 @@
 
 1. Go to github.com/jacek-bulatek/kurson, open "Pull requests" tab and choose pull request you were assigned to review.
 
-2. Choose "Files changed" subtab as shown on the picture.
+2. Choose "Files changed" subtab as shown in the picture.
 
 ![](https://raw.githubusercontent.com/jacek-bulatek/images/master/review.png)
 
